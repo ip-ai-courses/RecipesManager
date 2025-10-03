@@ -1,0 +1,5 @@
+{
+  "name": "Culinary Canvas",
+  "description": "A modern web app to store, manage, and search your personal recipes. Users can add their own recipes, browse existing ones, and search by name or ingredients. It also features an AI-powered recipe generator to spark culinary inspiration.",
+  "requestFramePermissions": []
+}
